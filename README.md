@@ -68,7 +68,11 @@ This project is **completely safe** to upload to GitHub! Here's why:
    ```
    http://localhost:3000
    ```
-
+6. **Set up admin access** (optional)
+   ```
+   Visit: http://localhost:3000/admin-setup
+   Click "Make Me Admin" to get admin access
+   ```
 ## �📋 Features
 
 ### User Features
